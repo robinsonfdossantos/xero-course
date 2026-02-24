@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/xero-course/static/css/main.e6c13ad2.css",
+    "main.js": "/xero-course/static/js/main.6b99dfc6.js",
+    "static/js/453.fd48ffe4.chunk.js": "/xero-course/static/js/453.fd48ffe4.chunk.js",
+    "index.html": "/xero-course/index.html",
+    "main.e6c13ad2.css.map": "/xero-course/static/css/main.e6c13ad2.css.map",
+    "main.6b99dfc6.js.map": "/xero-course/static/js/main.6b99dfc6.js.map",
+    "453.fd48ffe4.chunk.js.map": "/xero-course/static/js/453.fd48ffe4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.6b99dfc6.js"
+  ]
+}
